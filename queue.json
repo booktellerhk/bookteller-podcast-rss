@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "id": "b01ep01-zh-hk",
+    "episode": "B01EP01",
+    "lang": "zh-hk",
+    "title": "壞情緒唔係 Bug！點解越逼自己正面，返工越內耗？｜B01EP01",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep01/B01EP01_zh-hk.mp3",
+    "audio_bytes": 20858260,
+    "duration_sec": 869,
+    "publish_at": "2027-01-04T06:00:00+08:00",
+    "youtube_url": "https://youtu.be/BOCoO88uiTU",
+    "published": false
+  },
+  {
+    "id": "b01ep01-zh-tw",
+    "episode": "B01EP01",
+    "lang": "zh-tw",
+    "title": "壞情緒不是 Bug！為什麼越逼自己正面，上班越內耗？｜B01EP01",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep01/B01EP01_zh-tw.mp3",
+    "audio_bytes": 21822484,
+    "duration_sec": 909,
+    "publish_at": "2027-01-04T06:00:00+08:00",
+    "youtube_url": "https://youtu.be/NtQokVUWkug",
+    "published": false
+  },
+  {
+    "id": "b01ep01-en",
+    "episode": "B01EP01",
+    "lang": "en",
+    "title": "Bad Emotions Aren't a Bug: Why Forcing Positivity Drains You at Work｜B01EP01",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep01/B01EP01_en.mp3",
+    "audio_bytes": 23549332,
+    "duration_sec": 981,
+    "publish_at": "2027-01-04T06:00:00-05:00",
+    "youtube_url": "https://youtu.be/HpEt1wMgVxY",
+    "published": false
+  }
+]
