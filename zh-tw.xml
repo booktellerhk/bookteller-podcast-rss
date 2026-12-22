@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>說書會</title>
+    <link>https://www.youtube.com/channel/UCL1RjnszVIMB2pXbxpPOg2g</link>
+    <language>zh-tw</language>
+    <description>說書會以國語為你深度拆解優質好書，陪你在忙碌生活中找回自己與內在平衡。</description>
+    <atom:link href="https://booktellerhk.github.io/bookteller-podcast-rss/zh-tw.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>說書會</itunes:author>
+    <itunes:owner>
+      <itunes:name>說書會</itunes:name>
+      <itunes:email>bookteller.hk@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://booktellerhk.github.io/bookteller-podcast-rss/cover-zh.jpg" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement" />
+    </itunes:category>
+  </channel>
+</rss>
