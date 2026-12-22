@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>BookTeller</title>
+    <link>https://www.youtube.com/channel/UCDpzE-pY-_Cb-PvtErSQ-mA</link>
+    <language>en-us</language>
+    <description>BookTeller breaks down insightful books into clear, practical ideas to help you reconnect with yourself and find inner balance.</description>
+    <atom:link href="https://booktellerhk.github.io/bookteller-podcast-rss/en.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>BookTeller</itunes:author>
+    <itunes:owner>
+      <itunes:name>BookTeller</itunes:name>
+      <itunes:email>bookteller.hk@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://booktellerhk.github.io/bookteller-podcast-rss/cover-en.jpg" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement" />
+    </itunes:category>
+  </channel>
+</rss>
