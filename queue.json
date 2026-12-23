@@ -37,5 +37,44 @@
     "publish_at": "2027-01-04T06:00:00-05:00",
     "youtube_url": "https://youtu.be/HpEt1wMgVxY",
     "published": false
+  },
+  {
+    "id": "b01ep02-zh-hk",
+    "episode": "B01EP02",
+    "lang": "zh-hk",
+    "title": "點解你成日覺得「控制唔到情緒」？拆解前額葉與最小努力原則｜B01EP02",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep02/B01EP02_zh-hk.mp3",
+    "audio_bytes": 20591572,
+    "duration_sec": 858,
+    "publish_at": "2027-01-07T06:00:00+08:00",
+    "youtube_url": "https://youtu.be/3kfwFP1nWoo",
+    "published": false
+  },
+  {
+    "id": "b01ep02-zh-tw",
+    "episode": "B01EP02",
+    "lang": "zh-tw",
+    "title": "為什麼你總覺得「控制不了情緒」？拆解前額葉與最小努力原則｜B01EP02",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep02/B01EP02_zh-tw.mp3",
+    "audio_bytes": 21745876,
+    "duration_sec": 906,
+    "publish_at": "2027-01-07T06:00:00+08:00",
+    "youtube_url": "https://youtu.be/Me4RpUlY4A8",
+    "published": false
+  },
+  {
+    "id": "b01ep02-en",
+    "episode": "B01EP02",
+    "lang": "en",
+    "title": "Why You Feel Out of Control: Your Prefrontal Cortex & the Law of Least Work｜B01EP02",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep02/B01EP02_en.mp3",
+    "audio_bytes": 23946196,
+    "duration_sec": 998,
+    "publish_at": "2027-01-07T06:00:00-05:00",
+    "youtube_url": "https://youtu.be/Brs2bhfdNmQ",
+    "published": false
   }
 ]
