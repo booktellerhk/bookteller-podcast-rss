@@ -76,5 +76,44 @@
     "publish_at": "2027-01-07T06:00:00-05:00",
     "youtube_url": "https://youtu.be/Brs2bhfdNmQ",
     "published": false
+  },
+  {
+    "id": "b01ep03-zh-hk",
+    "episode": "B01EP03",
+    "lang": "zh-hk",
+    "title": "唔使凡事即刻面對！點解識得「策略性走佬」同講「你」先至真正冷靜？｜B01EP03",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep03/B01EP03_zh-hk.mp3",
+    "audio_bytes": 19932628,
+    "duration_sec": 830,
+    "publish_at": "2027-01-11T06:00:00+08:00",
+    "youtube_url": "https://youtu.be/7VFOtJYxg38",
+    "published": false
+  },
+  {
+    "id": "b01ep03-zh-tw",
+    "episode": "B01EP03",
+    "lang": "zh-tw",
+    "title": "不必凡事立刻面對！為什麼懂得「策略性抽離」和說「你」才真正冷靜？｜B01EP03",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep03/B01EP03_zh-tw.mp3",
+    "audio_bytes": 20595028,
+    "duration_sec": 858,
+    "publish_at": "2027-01-11T06:00:00+08:00",
+    "youtube_url": "https://youtu.be/vIa5oyFl2rI",
+    "published": false
+  },
+  {
+    "id": "b01ep03-en",
+    "episode": "B01EP03",
+    "lang": "en",
+    "title": "Why Stepping Away Beats Forcing It: Strategic Avoidance & \"You\" Self-Talk｜B01EP03",
+    "description": "",
+    "audio_url": "https://github.com/booktellerhk/bookteller-podcast-rss/releases/download/podcast-b01ep03/B01EP03_en.mp3",
+    "audio_bytes": 22073620,
+    "duration_sec": 920,
+    "publish_at": "2027-01-11T06:00:00-05:00",
+    "youtube_url": "https://youtu.be/CJ90kk6UebY",
+    "published": false
   }
 ]
